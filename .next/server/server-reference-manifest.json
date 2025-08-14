@@ -1,0 +1,85 @@
+{
+  "node": {
+    "99796a8394f56171906434853423f11cb465316c": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "27441d3c03bd2a089e84c11a0a64f1fb560cba90": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "74294713fb5bf2fb0354d89842c0b3a4b4368c10": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "92ef427021403ce3c245a707b5b4de730dd16796": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "b3420f9e054b3415e624b96378f422679a6461a5": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "58c15f09d3afa4505177bad9fdfbf84a427cd47b": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "0af7a24e972330f4ddfc8182ca0a57b53a2ab5cf": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    },
+    "10cc53bc77ee6233d3a88a8fb848fe47938b579a": {
+      "workers": {
+        "app/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!",
+        "app/products/[id]/page": "(rsc)/./node_modules/next/dist/build/webpack/loaders/next-flight-action-entry-loader.js?actions=%5B%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Factions%2Findex.ts%22%2C%5B%22scrapeAndStoreProduct%22%2C%22getProductById%22%2C%22getAllProducts%22%2C%22getSimilarProducts%22%2C%22addUserEmailToProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fscraper%2Findex.ts%22%2C%5B%22scrapeAmazonProduct%22%5D%5D%2C%5B%22%2FUsers%2Fsudhirsingh%2FDesktop%2Fdealdrip%2Flib%2Fnodemailer%2Findex.ts%22%2C%5B%22generateEmailBody%22%2C%22sendEmail%22%5D%5D%5D&__client_imported__=!"
+      },
+      "layer": {
+        "app/page": "rsc",
+        "app/products/[id]/page": "rsc"
+      }
+    }
+  },
+  "edge": {}
+}
